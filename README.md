@@ -2,7 +2,7 @@
 
 **Technical Lead & Software Architect | Agentic Engineering**
 
-I lead an engineering team and design the architecture behind software that businesses run on every day: e-commerce platforms, currency-exchange and payment systems, CRMs and back-office tools, delivered on web, mobile and desktop. I have been building software since 2010 and I still write code daily.
+I lead an engineering team and design the architecture behind software that businesses run on every day: e-commerce platforms, currency-exchange and payment systems, CRMs and back-office tools, delivered on web, mobile and desktop. I have been building software since 2010.
 
 I am the tech lead at [OIS Solutions](https://www.ois-solutions.ch) in Geneva and the founder of [Up Solutions](https://up-solutions.net), the software company I started in Istanbul in 2010.
 
