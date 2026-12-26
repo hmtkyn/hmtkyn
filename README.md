@@ -17,7 +17,7 @@ I am the tech lead at [OIS Solutions](https://www.ois-solutions.ch) in Geneva an
 ## Selected projects
 
 - **[ShipSavvy](https://shipsavvy.com).** The shipping platform of LogX Group for e-commerce sellers, with apps and integrations for store platforms such as Shopify. I built it with the team in 2022, with Python (FastAPI), Laravel, Vue.js and AWS.
-- **[Ben S. Digital Change](https://www.bens-digital-change.com).** An online CHF–EUR exchange service for cross-border workers. I built the web platform and the mobile app, with TypeScript, Next.js and Prisma. It has since passed 35,000 customers and 250,000 transactions (2025 figures published by the company).
+- **[Ben S. Digital Change](https://www.bens-digital-change.com).** An online CHF–EUR exchange service for cross-border workers: a web platform and a mobile app, built with TypeScript, Next.js and Prisma. It has since passed 35,000 customers and 250,000 transactions (2025 figures published by the company).
 
 Part of my work is open source: an [MCP server and CLI](https://github.com/the-up/tsb-kasko-mcp) for Turkish vehicle insurance values and a [Claude skill](https://github.com/the-up/hydrogen-ecommerce-ux) for Shopify Hydrogen storefronts.
 
